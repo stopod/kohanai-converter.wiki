@@ -22,6 +22,7 @@
 　アカウント情報は保持しませんが、一応自己責任でお願いします。
 　（多分大丈夫だとは思う。。たぶん。。。）
 　ツイート機能参考：https://developer.twitter.com/en/docs/twitter-for-websites/tweet-button/overview
+　ちょっと動作が不安定、たぶん非同期とかそのへん...？いやよくわからん。
 
 ***
 最終更新日：2021/05/03 (微修正)
