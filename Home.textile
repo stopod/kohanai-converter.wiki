@@ -23,5 +23,7 @@
 　（多分大丈夫だとは思う。。たぶん。。。）
 　ツイート機能参考：https://developer.twitter.com/en/docs/twitter-for-websites/tweet-button/overview
 
+　問題はいしゅーに投げてください。
+
 ***
 最終更新日：2021/05/03 (微修正)
